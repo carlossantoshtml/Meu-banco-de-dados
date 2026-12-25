@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cadastro </title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+
+<body>
+    <h1>Cadastro de Usuario</h1>
+
+    
+       <form id="formcadastro">
+           
+                <div class="linha-1">
+                    <div class="campo">
+                        <h2>Nome Completo</h2>
+                        <input type="text" id="nome" placeholder="digite o nome completo" required>
+                    </div>
+                    <div class="campo-input">
+                        <h2>CPF</h2>
+                        <input type="text" id="CPF" placeholder="000.000.000.00">
+                    </div>
+                </div>
+                <div class="linha-2">
+                    <div><h2>Data de Nascimento</h2>
+                    <input type="date" id="data">
+                </div>
+                    <div>
+                        <h2>sexo</h2>
+                        <select name="sexo" id="sexo">
+                            <option value="">selecione uma opção</option>
+                            <option value="Masculino">Masculino</option>
+                            <option value="Feminino">Feminino</option>
+                            <option value="outros">outros</option>
+                        </select>
+                    </div>
+                </div>
+           
+           
+                    <div class="linha-3">
+                <div>
+                    <h2>E-mail</h2>
+                    <input type="email" id="email" placeholder="E-mail">
+                </div>
+                <div>
+                    <h2>Telefone</h2>
+                    <input type="tel" id="telefone" placeholder="Telefone">
+                </div>
+                    </div>
+           
+                    <div>
+                <h2>Endereço</h2>
+                <input type="text" id="endereço" placeholder="Endereço">
+                    </div>
+           
+                    <div class="linha-4">
+                <div>
+                    <h2>Cidade</h2>
+                    <input type="text" id="cidade" placeholder="Cidade">
+                </div>
+                <div>
+                    <h2>Estado</h2>
+                    <select name="selecione" id="selecione">
+                        <option value="selecione uma opção">Selecione uma opção</option>
+                        <option value="São Paulo">SP</option>
+                        <option value="Bahia">BH</option>
+                    </select>
+                </div>
+                <div>
+                    <h2>CEP</h2>
+                    <input type="text" id="CEP" placeholder="00000-000">
+                </div>
+                    </div>
+           
+       
+                <button type="submit">salvar</button>
+               
+       </form>
+
+<script src="script.js"></script>
+</body>
+
+</html>
